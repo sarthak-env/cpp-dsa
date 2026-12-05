@@ -13,11 +13,11 @@ Original by **CodeWithNishchal**. Problem text is exactly as written in the PDF,
 Topics covered: Relational operators, logical operators, nested if, multiple conditions.
 
 ### Level 1: Simple Conditions (Getting started)
-- [] 1. Take a number and print whether it's positive, negative, or zero.
-- [] 2. Check if a number is even or odd.
-- [] 3. Check if a number is divisible by 5.
-- [] 4. Check if a number is divisible by both 3 and 5.
-- [] 5. Check if a given year is a leap year.
+- [x] 1. Take a number and print whether it's positive, negative, or zero.
+- [x] 2. Check if a number is even or odd.
+- [x] 3. Check if a number is divisible by 5.
+- [x] 4. Check if a number is divisible by both 3 and 5.
+- [x] 5. Check if a given year is a leap year.
 - [] 6. Take two numbers and print the larger one.
 - [] 7. Take three numbers and print the largest.
 - [] 8. Take a temperature value and print "Cold", "Warm", or "Hot" using range conditions.
