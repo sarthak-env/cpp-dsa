@@ -18,7 +18,7 @@ Topics covered: Relational operators, logical operators, nested if, multiple con
 - [x] 3. Check if a number is divisible by 5.
 - [x] 4. Check if a number is divisible by both 3 and 5.
 - [x] 5. Check if a given year is a leap year.
-- [] 6. Take two numbers and print the larger one.
+- [x] 6. Take two numbers and print the larger one.
 - [] 7. Take three numbers and print the largest.
 - [] 8. Take a temperature value and print "Cold", "Warm", or "Hot" using range conditions.
 - [] 9. Take a character and check if it's a vowel or consonant.
