@@ -20,7 +20,7 @@ Topics covered: Relational operators, logical operators, nested if, multiple con
 - [x] 5. Check if a given year is a leap year.
 - [x] 6. Take two numbers and print the larger one.
 - [x] 7. Take three numbers and print the largest.
-- [] 8. Take a temperature value and print "Cold", "Warm", or "Hot" using range conditions.
+- [x] 8. Take a temperature value and print "Cold", "Warm", or "Hot" using range conditions.
 - [] 9. Take a character and check if it's a vowel or consonant.
 - [] 10. Take a character and check whether it's uppercase, lowercase, a digit, or a special character.
 
