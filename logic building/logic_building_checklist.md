@@ -21,7 +21,7 @@ Topics covered: Relational operators, logical operators, nested if, multiple con
 - [x] 6. Take two numbers and print the larger one.
 - [x] 7. Take three numbers and print the largest.
 - [x] 8. Take a temperature value and print "Cold", "Warm", or "Hot" using range conditions.
-- [] 9. Take a character and check if it's a vowel or consonant.
+- [x] 9. Take a character and check if it's a vowel or consonant.
 - [] 10. Take a character and check whether it's uppercase, lowercase, a digit, or a special character.
 
 ### Level 2: Nested If & Multiple Conditions
