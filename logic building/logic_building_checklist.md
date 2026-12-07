@@ -25,9 +25,9 @@ Topics covered: Relational operators, logical operators, nested if, multiple con
 - [x] 10. Take a character and check whether it's uppercase, lowercase, a digit, or a special character.
 
 ### Level 2: Nested If & Multiple Conditions
-- [] 1. Take three sides and check if they form a valid triangle.
-- [] 2. If the sides form a valid triangle, determine whether it is equilateral, isosceles, or scalene.
-- [] 3. Take marks (0–100) and print the corresponding grade (A/B/C/D/F).
+- [x] 1. Take three sides and check if they form a valid triangle.
+- [x] 2. If the sides form a valid triangle, determine whether it is equilateral, isosceles, or scalene.
+- [x] 3. Take marks (0–100) and print the corresponding grade (A/B/C/D/F).
 - [] 4. Check if one of two given numbers is a multiple of the other.
 - [] 5. Take the hour of the day (0–23) and print "Good Morning", "Good Afternoon", "Good Evening", or "Good Night".
 - [] 6. Check voting eligibility for a given age (18+).
