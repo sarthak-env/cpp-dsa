@@ -5,20 +5,17 @@
 #include<iostream>
 using namespace std;
 
-#include <iostream>
-using namespace std;
-
 int main() {
     int num_1, num_2;
     cout << "Enter two numbers: ";
     cin >> num_1 >> num_2;
 
-    if (num_1 > 0 && num_2 > 0) {
+    if (num_1 > 0 && num_2 > 0){
         if (num_1 % num_2 == 0 || num_2 % num_1 == 0) {
-            cout << "One of the numbers is a multiple of the other." << endl;
+            cout << "One of the numbers is a multiple of the other \n";
         } 
         else {
-            cout << "Neither number is a multiple of the other." << endl;
+            cout << "Neither number is a multiple of the other \n";
         }
     } 
     else {
