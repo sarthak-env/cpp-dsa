@@ -46,7 +46,7 @@ Topics covered: Relational operators, logical operators, nested if, multiple con
 - [x] 7. Check if an amount can be evenly divided into 2000, 500, and 100 currency notes.
 - [x] 8. Check if a number lies within the range [100, 999].
 - [x] 9. Take two angles of a triangle and compute the third angle.
-- [] 10. Check whether a number is a perfect square (without using the square root function).
+- [x] 10. Check whether a number is a perfect square (without using the square root function).
 
 ### Level 4: Logical Operators & Compound Statements
 - [] 1. Take a character and check if it is a letter, a digit, or neither.
