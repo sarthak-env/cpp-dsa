@@ -42,7 +42,7 @@ Topics covered: Relational operators, logical operators, nested if, multiple con
 - [x] 3. Take a 4-digit number and check if the first and last digits are equal.
 - [x] 4. Check whether a given integer is single-digit, double-digit, or multi-digit.
 - [x] 5. Check if a number is a multiple of 7 or ends with 7.
-- [] 6. Take coordinates (x, y) and determine which quadrant the point lies in.
+- [x] 6. Take coordinates (x, y) and determine which quadrant the point lies in.
 - [] 7. Check if an amount can be evenly divided into 2000, 500, and 100 currency notes.
 - [] 8. Check if a number lies within the range [100, 999].
 - [] 9. Take two angles of a triangle and compute the third angle.
