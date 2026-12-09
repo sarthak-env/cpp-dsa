@@ -45,7 +45,7 @@ Topics covered: Relational operators, logical operators, nested if, multiple con
 - [x] 6. Take coordinates (x, y) and determine which quadrant the point lies in.
 - [x] 7. Check if an amount can be evenly divided into 2000, 500, and 100 currency notes.
 - [x] 8. Check if a number lies within the range [100, 999].
-- [] 9. Take two angles of a triangle and compute the third angle.
+- [x] 9. Take two angles of a triangle and compute the third angle.
 - [] 10. Check whether a number is a perfect square (without using the square root function).
 
 ### Level 4: Logical Operators & Compound Statements
