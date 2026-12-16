@@ -1,4 +1,4 @@
-// Problem: Check if a number is a palindrome (a number that reads the exact same backward as it does forward).
+         // Problem: Check if a number is a palindrome (a number that reads the exact same backward as it does forward).
 // Phase: 2 - Loops & Patterns
 // Level: 2 [Q3]
 
