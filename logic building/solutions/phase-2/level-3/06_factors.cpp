@@ -11,7 +11,7 @@ int main(){
     cout<<"What's the number?: ";
     cin>>num;
 
-    if(cin.fail()){ //check if the entered input (a) is non-numeric
+    if(cin.fail()){ //check if the entered input is non-numeric
         cout<<"Invalid input! Not a number \n";
         return 1;
     }

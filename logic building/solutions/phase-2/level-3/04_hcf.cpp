@@ -10,7 +10,7 @@ int main(){
     cout<<"Enter the first number: ";
     cin>>num_1;
     
-    if(cin.fail()){ //check if the entered input (a) is non-numeric
+    if(cin.fail()){ //check if the entered input is non-numeric
         cout<<"Invalid input! Not a number \n";
         return 1;
     }
@@ -18,7 +18,7 @@ int main(){
     cout<<"Enter the second number: ";
     cin>>num_2;
 
-    if(cin.fail()){ //check if the entered input (b) is non-numeric
+    if(cin.fail()){ //check if the entered input is non-numeric
         cout<<"Invalid input! Not a number \n";
         return 1;
     }
