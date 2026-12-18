@@ -115,7 +115,7 @@ Topics covered: for, while, nested loops, break/continue, mathematical series.
 - [x] 10. Print first n terms of a geometric progression (a, r).
 
 ### Level 4: Pattern Printing (Stars & Numbers)
-- [] 1. Print a single star (*).
+- [x] 1. Print a single star (*).
 - [] 2. Print four stars (****) in one line.
 - [] 3. Print n stars on the same line.
 - [] 4. Print a square of stars (n × n).
