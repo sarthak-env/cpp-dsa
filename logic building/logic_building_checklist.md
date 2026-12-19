@@ -119,11 +119,11 @@ Topics covered: for, while, nested loops, break/continue, mathematical series.
 - [x] 2. Print four stars (****) in one line.
 - [x] 3. Print n stars on the same line.
 - [x] 4. Print a square of stars (n × n).
-- [] 5. Print an increasing triangle of stars (row i has i stars).
+- [x] 5. Print an increasing triangle of stars (row i has i stars).
 - [] 6. Print a right-aligned triangle of stars.
 - [] 7. Print stars in even numbers per row (2, 4, 6, 8, 10).
 - [ ] 8. Print stars in odd numbers per row (1, 3, 5, 7, 9).
-- [ ] 9. Print a centered pyramid of stars.
+- [ ] 9. Print a centered   pyramid of stars.
 - [ ] 10. Print a pyramid where stars and blank spaces alternate in each row (use 'b' for a blank: bbbb*, bbb*b*, bb*b*b*, …).
 - [ ] 11. Print numbers in an increasing sequence (1, 12, 123, 1234, 12345).
 - [ ] 12. Print the same number repeated in each row (1, 22, 333, 4444, 55555).
