@@ -127,7 +127,7 @@ Topics covered: for, while, nested loops, break/continue, mathematical series.
 - [x] 10. Print a pyramid where stars and blank spaces alternate in each row (use 'b' for a blank: bbbb*, bbb*b*, bb*b*b*, …).
 - [x] 11. Print numbers in an increasing sequence (1, 12, 123, 1234, 12345).
 - [x] 12. Print the same number repeated in each row (1, 22, 333, 4444, 55555).
-- [ ] 13. Print consecutive numbers in a triangle (1 / 2 3 / 4 5 6 / 7 8 9 10 / 11 12 13 14 15).
+- [x] 13. Print consecutive numbers in a triangle (1 / 2 3 / 4 5 6 / 7 8 9 10 / 11 12 13 14 15).
 - [ ] 14. Print consecutive numbers in a 7-row triangle, keeping only the last digit of each number (wraps from 9 to 0).
 - [ ] 15. Print a triangle of alternating 1s and 0s that continues across rows (1 / 0 1 / 0 1 0 / 1 0 1 0 / 1 0 1 0 1).
 - [ ] 16. Print a triangle of consecutive alphabets (A / B C / D E F / G H I J / K L M N O).
