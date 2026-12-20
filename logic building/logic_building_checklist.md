@@ -129,7 +129,7 @@ Topics covered: for, while, nested loops, break/continue, mathematical series.
 - [x] 12. Print the same number repeated in each row (1, 22, 333, 4444, 55555).
 - [x] 13. Print consecutive numbers in a triangle (1 / 2 3 / 4 5 6 / 7 8 9 10 / 11 12 13 14 15).
 - [x] 14. Print consecutive numbers in a 7-row triangle, keeping only the last digit of each number (wraps from 9 to 0).
-- [ ] 15. Print a triangle of alternating 1s and 0s that continues across rows (1 / 0 1 / 0 1 0 / 1 0 1 0 / 1 0 1 0 1).
+- [x] 15. Print a triangle of alternating 1s and 0s that continues across rows (1 / 0 1 / 0 1 0 / 1 0 1 0 / 1 0 1 0 1).
 - [ ] 16. Print a triangle of consecutive alphabets (A / B C / D E F / G H I J / K L M N O).
 - [ ] 17. Print a triangle where each row repeats its own alphabet (A / B B / C C C / D D D D / E E E E E).
 - [ ] 18. Print an increasing triangle of alphabets starting from A in every row (A / A B / A B C / A B C D / A B C D E).
