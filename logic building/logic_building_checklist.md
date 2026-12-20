@@ -124,7 +124,7 @@ Topics covered: for, while, nested loops, break/continue, mathematical series.
 - [x] 7. Print stars in even numbers per row (2, 4, 6, 8, 10).
 - [x] 8. Print stars in odd numbers per row (1, 3, 5, 7, 9).
 - [x] 9. Print a centered   pyramid of stars.
-- [ ] 10. Print a pyramid where stars and blank spaces alternate in each row (use 'b' for a blank: bbbb*, bbb*b*, bb*b*b*, …).
+- [x] 10. Print a pyramid where stars and blank spaces alternate in each row (use 'b' for a blank: bbbb*, bbb*b*, bb*b*b*, …).
 - [ ] 11. Print numbers in an increasing sequence (1, 12, 123, 1234, 12345).
 - [ ] 12. Print the same number repeated in each row (1, 22, 333, 4444, 55555).
 - [ ] 13. Print consecutive numbers in a triangle (1 / 2 3 / 4 5 6 / 7 8 9 10 / 11 12 13 14 15).
