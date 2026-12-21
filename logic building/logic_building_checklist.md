@@ -133,8 +133,8 @@ Topics covered: for, while, nested loops, break/continue, mathematical series.
 - [x] 16. Print a triangle of consecutive alphabets (A / B C / D E F / G H I J / K L M N O).
 - [x] 17. Print a triangle where each row repeats its own alphabet (A / B B / C C C / D D D D / E E E E E).
 - [x] 18. Print an increasing triangle of alphabets starting from A in every row (A / A B / A B C / A B C D / A B C D E).
-- [ ] 19. Print a centered pyramid of continuous alphabets (A / BCD / EFGHI / JKLMNOP / QRSTUVWXY).
-- [ ] 20. Print an increasing triangle of numbers from 1 to i in each row (1 / 12 / 123 / 1234 / 12345).
+- [x] 19. Print a centered pyramid of continuous alphabets (A / BCD / EFGHI / JKLMNOP / QRSTUVWXY).
+- [x] 20. Print an increasing triangle of numbers from 1 to i in each row (1 / 12 / 123 / 1234 / 12345).
 - [ ] 21. Print a centered number pyramid that goes up and then back down in each row (1 / 121 / 12321 / 1234321 / 123454321).
 - [ ] 22. Print a right-facing half diamond of stars (1 to n stars, then n−1 back down to 1).
 - [ ] 23. Print a triangle of stars that grows from 1 to n and then shrinks from n back to 1 (the widest row appears twice).
