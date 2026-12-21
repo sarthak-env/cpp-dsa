@@ -139,7 +139,7 @@ Topics covered: for, while, nested loops, break/continue, mathematical series.
 - [x] 22. Print a right-facing half diamond of stars (1 to n stars, then n−1 back down to 1).
 - [x] 23. Print a triangle of stars that grows from 1 to n and then shrinks from n back to 1 (the widest row appears twice).
 - [x] 24. Print a diamond of stars (a centered pyramid followed by an inverted centered pyramid).
-- [ ] 25. Print a centered number pyramid that counts down from n and back up in each row (5 / 545 / 54345 / 5432345 / 543212345).
+- [x] 25. Print a centered number pyramid that counts down from n and back up in each row (5 / 545 / 54345 / 5432345 / 543212345).
 ### 🔴 Level 5: Logical Loop Combinations
 - [ ] 1. Print all numbers whose sum of digits is even (1–100).
 - [ ] 2. Count how many numbers between 1–500 are divisible by 7 but not by 5.
