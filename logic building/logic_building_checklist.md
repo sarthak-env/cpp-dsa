@@ -143,7 +143,7 @@ Topics covered: for, while, nested loops, break/continue, mathematical series.
 ### Level 5: Logical Loop Combinations
 - [x] 1. Print all numbers whose sum of digits is even (1–100).
 - [x] 2. Count how many numbers between 1–500 are divisible by 7 but not by 5.
-- [ ] 3. Print all numbers that are palindromes between 1–500.
+- [x] 3. Print all numbers that are palindromes between 1–500.
 - [ ] 4. Print numbers between 1–100 whose digits add up to a multiple of 3.
 - [ ] 5. Find the smallest and largest digit in a given number.
 - [ ] 6. Print all numbers from 1–n whose binary representation has an even number of 1s.
