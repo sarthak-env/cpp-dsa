@@ -142,7 +142,7 @@ Topics covered: for, while, nested loops, break/continue, mathematical series.
 - [x] 25. Print a centered number pyramid that counts down from n and back up in each row (5 / 545 / 54345 / 5432345 / 543212345).
 ### Level 5: Logical Loop Combinations
 - [x] 1. Print all numbers whose sum of digits is even (1–100).
-- [ ] 2. Count how many numbers between 1–500 are divisible by 7 but not by 5.
+- [x] 2. Count how many numbers between 1–500 are divisible by 7 but not by 5.
 - [ ] 3. Print all numbers that are palindromes between 1–500.
 - [ ] 4. Print numbers between 1–100 whose digits add up to a multiple of 3.
 - [ ] 5. Find the smallest and largest digit in a given number.
