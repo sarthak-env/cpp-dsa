@@ -148,7 +148,7 @@ Topics covered: for, while, nested loops, break/continue, mathematical series.
 - [x] 5. Find the smallest and largest digit in a given number.
 - [x] 6. Print all numbers from 1–n whose binary representation has an even number of 1s.
 - [x] 7. Print a pattern where each row i prints i*i.
-- [ ] 8. Print factorial of each number from 1 to n.
+- [x] 8. Print factorial of each number from 1 to n.
 - [ ] 9. Print the sum of all odd digits and even digits separately in a number.
 - [ ] 10. Take 5 numbers as input. If the user enters 0, skip it using continue. At the end, print the sum of all non-zero numbers entered.
 
