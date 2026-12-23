@@ -150,7 +150,7 @@ Topics covered: for, while, nested loops, break/continue, mathematical series.
 - [x] 7. Print a pattern where each row i prints i*i.
 - [x] 8. Print factorial of each number from 1 to n.
 - [x] 9. Print the sum of all odd digits and even digits separately in a number.
-- [ ] 10. Take 5 numbers as input. If the user enters 0, skip it using continue. At the end, print the sum of all non-zero numbers entered.
+- [x] 10. Take 5 numbers as input. If the user enters 0, skip it using continue. At the end, print the sum of all non-zero numbers entered.
 
 ---
 
