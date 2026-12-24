@@ -9,7 +9,7 @@ Original by **CodeWithNishchal**. Problem text is exactly as written in the PDF,
 ---
 
 ## Phase 1 – Conditional Thinking (If–Else, Boolean Logic)
- Goal: Understand how to make decisions using conditions.
+Goal: Understand how to make decisions using conditions.
 Topics covered: Relational operators, logical operators, nested if, multiple conditions.
 
 ### Level 1: Simple Conditions (Getting started)
@@ -158,7 +158,7 @@ Topics covered: for, while, nested loops, break/continue, mathematical series.
 🎯 Goal: Develop logical decomposition and base-condition thinking.
 Topics covered: recursive definition, base cases, call stack tracing.
 
-### 🟢 Level 1: Foundation of Recursion (Base + Recursive Case)
+### Level 1: Foundation of Recursion (Base + Recursive Case)
 - [ ] 1. Print numbers from 1 to n using recursion.
 - [ ] 2. Print numbers from n down to 1 using recursion.
 - [ ] 3. Print only even numbers from 1 to n recursively.
@@ -170,7 +170,7 @@ Topics covered: recursive definition, base cases, call stack tracing.
 - [ ] 9. Print Fibonacci series up to n terms recursively.
 - [ ] 10. Find sum of digits of a number recursively.
 
-### 🟡 Level 2: Number-based Recursive Thinking
+### Level 2: Number-based Recursive Thinking
 - [ ] 1. Count the number of digits in a number recursively.
 - [ ] 2. Reverse a number recursively.
 - [ ] 3. Check if a number is a palindrome using recursion.
@@ -182,7 +182,7 @@ Topics covered: recursive definition, base cases, call stack tracing.
 - [ ] 9. Calculate the sum of first n odd numbers recursively.
 - [ ] 10. Find nCr (Combination formula) recursively using Pascal's relation.
 
-### 🟠 Level 3: Pattern & Printing Problems
+### Level 3: Pattern & Printing Problems
 - [ ] 1. Print a line of n stars recursively.
 - [ ] 2. Print a square of stars recursively (n×n).
 - [ ] 3. Print a triangle of stars recursively (top-down).
@@ -194,7 +194,7 @@ Topics covered: recursive definition, base cases, call stack tracing.
 - [ ] 9. Print sum of series 1 + 2 + 3 + ... + n recursively and display each step.
 - [ ] 10. Print pattern of characters (A, AB, ABC, ...) recursively.
 
-### 🔵 Level 4: String-based Recursion
+### Level 4: String-based Recursion
 - [ ] 1. Reverse a string using recursion.
 - [ ] 2. Check if a string is palindrome using recursion.
 - [ ] 3. Count vowels in a string recursively.
@@ -209,10 +209,10 @@ Topics covered: recursive definition, base cases, call stack tracing.
 ---
 
 ## PHASE 4 — BASIC ARRAYS (Iterative Logical Thinking)
-🎯 Goal: Build the ability to handle a collection logically.
+Goal: Build the ability to handle a collection logically.
 Topics covered: traversal, frequency, simple manipulation, aggregations.
 
-### 🟢 Level 1: Fundamentals of Arrays
+### Level 1: Fundamentals of Arrays
 - [ ] 1. Input n and take n integers into an array; print them.
 - [ ] 2. Find the sum of all elements in an array.
 - [ ] 3. Find the average of array elements.
@@ -224,7 +224,7 @@ Topics covered: traversal, frequency, simple manipulation, aggregations.
 - [ ] 9. Find the index of the minimum element.
 - [ ] 10. Take n elements and print only those greater than a given value k.
 
-### 🟡 Level 2: Searching & Counting Logic
+### Level 2: Searching & Counting Logic
 - [ ] 1. Input an element x — check if it exists in the array.
 - [ ] 2. Count how many times a given element appears.
 - [ ] 3. Find the first occurrence of a given number.
@@ -236,7 +236,7 @@ Topics covered: traversal, frequency, simple manipulation, aggregations.
 - [ ] 9. Count how many numbers are divisible by 3 and 5 both.
 - [ ] 10. Count how many elements are perfect squares.
 
-### 🟠 Level 3: Transformation & Manipulation
+### Level 3: Transformation & Manipulation
 - [ ] 1. Create a new array containing squares of all numbers.
 - [ ] 2. Create a new array containing only even elements.
 - [ ] 3. Replace every negative number with 0.
@@ -248,7 +248,7 @@ Topics covered: traversal, frequency, simple manipulation, aggregations.
 - [ ] 9. Swap alternate elements (1st ↔ 2nd, 3rd ↔ 4th, etc.).
 - [ ] 10. Copy one array to another manually.
 
-### 🔵 Level 4: Aggregate & Comparative Thinking
+### Level 4: Aggregate & Comparative Thinking
 - [ ] 1. Compare two arrays — check if they are equal (same elements & order).
 - [ ] 2. Compare two arrays — check if they contain the same elements (ignore order).
 - [ ] 3. Merge two arrays into a third array.
@@ -260,7 +260,7 @@ Topics covered: traversal, frequency, simple manipulation, aggregations.
 - [ ] 9. Create a frequency array of numbers (count occurrence of each number).
 - [ ] 10. Print all elements that appear more than once.
 
-### 🔴 Level 5: Logical & Applied Array Problems
+### Level 5: Logical & Applied Array Problems
 - [ ] 1. Check if the array is sorted in ascending order.
 - [ ] 2. Check if the array is sorted in descending order.
 - [ ] 3. Find the second largest element in an array.
@@ -339,7 +339,7 @@ Topics covered: traversal, frequency, simple manipulation, aggregations.
 ---
 
 ## Phase 6 – Mixed Logical Challenges
-🎯 Goal: Strengthen logical thinking with character manipulation.
+Goal: Strengthen logical thinking with character manipulation.
 Topics covered: char array logic, string length, substring, conditions.
 
 ### Category 1: Number-Based Logical Combinations (10 Qs)
