@@ -33,7 +33,7 @@ int main(){
     }
 
     cout<<"The maximum element is "<<nums[maxIndex]<<"\n";
-    cout<<"Ane the index of maximum element is "<<maxIndex<<"\n";
+    cout<<"And the index of maximum element is "<<maxIndex<<"\n";
 
     return 0;
 }
