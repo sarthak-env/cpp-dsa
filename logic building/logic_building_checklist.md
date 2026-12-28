@@ -226,7 +226,7 @@ Topics covered: traversal, frequency, simple manipulation, aggregations.
 
 ### Level 2: Searching & Counting Logic
 - [x] 1. Input an element x — check if it exists in the array.
-- [ ] 2. Count how many times a given element appears.
+- [x] 2. Count how many times a given element appears.
 - [ ] 3. Find the first occurrence of a given number.
 - [ ] 4. Find the last occurrence of a given number.
 - [ ] 5. Check if all elements in an array are unique.
