@@ -213,19 +213,19 @@ Goal: Build the ability to handle a collection logically.
 Topics covered: traversal, frequency, simple manipulation, aggregations.
 
 ### Level 1: Fundamentals of Arrays
-- [ ] 1. Input n and take n integers into an array; print them.
-- [ ] 2. Find the sum of all elements in an array.
-- [ ] 3. Find the average of array elements.
-- [ ] 4. Find the maximum element in an array.
-- [ ] 5. Find the minimum element in an array.
-- [ ] 6. Count how many elements are positive, negative, or zero.
-- [ ] 7. Count how many elements are even and odd.
-- [ ] 8. Find the index of the maximum element.
-- [ ] 9. Find the index of the minimum element.
-- [ ] 10. Take n elements and print only those greater than a given value k.
+- [x] 1. Input n and take n integers into an array; print them.
+- [x] 2. Find the sum of all elements in an array.
+- [x] 3. Find the average of array elements.
+- [x] 4. Find the maximum element in an array.
+- [x] 5. Find the minimum element in an array.
+- [x] 6. Count how many elements are positive, negative, or zero.
+- [x] 7. Count how many elements are even and odd.
+- [x] 8. Find the index of the maximum element.
+- [x] 9. Find the index of the minimum element.
+- [x] 10. Take n elements and print only those greater than a given value k.
 
 ### Level 2: Searching & Counting Logic
-- [ ] 1. Input an element x — check if it exists in the array.
+- [x] 1. Input an element x — check if it exists in the array.
 - [ ] 2. Count how many times a given element appears.
 - [ ] 3. Find the first occurrence of a given number.
 - [ ] 4. Find the last occurrence of a given number.
