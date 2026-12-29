@@ -233,8 +233,8 @@ Topics covered: traversal, frequency, simple manipulation, aggregations.
 - [x] 6. Find the sum of even elements only.
 - [x] 7. Find the sum of odd elements only.
 - [x] 8. Find the count of prime numbers in the array.
-- [ ] 9. Count how many numbers are divisible by 3 and 5 both.
-- [ ] 10. Count how many elements are perfect squares.
+- [x] 9. Count how many numbers are divisible by 3 and 5 both.
+- [x] 10. Count how many elements are perfect squares.
 
 ### Level 3: Transformation & Manipulation
 - [ ] 1. Create a new array containing squares of all numbers.
