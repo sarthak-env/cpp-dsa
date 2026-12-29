@@ -229,7 +229,7 @@ Topics covered: traversal, frequency, simple manipulation, aggregations.
 - [x] 2. Count how many times a given element appears.
 - [x] 3. Find the first occurrence of a given number.
 - [x] 4. Find the last occurrence of a given number.
-- [ ] 5. Check if all elements in an array are unique.
+- [x] 5. Check if all elements in an array are unique.
 - [ ] 6. Find the sum of even elements only.
 - [ ] 7. Find the sum of odd elements only.
 - [ ] 8. Find the count of prime numbers in the array.
