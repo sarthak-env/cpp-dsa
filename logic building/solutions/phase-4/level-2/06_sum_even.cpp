@@ -18,7 +18,7 @@ int main(){
 
     int nums[count];
 
-    cout<<"What are the numbers "<<count<<" numbers?: \n";
+    cout<<"What are the "<<count<<" numbers?: \n";
 
     for(int i=0; i<count; i++){
         cin>>nums[i];
